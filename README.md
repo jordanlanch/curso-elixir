@@ -1,6 +1,6 @@
 # CursoElixir
 
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/curso-elixir.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only).
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/curso-elixir.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/curso-elixir`.
 
 **TODO: Add description**
 
